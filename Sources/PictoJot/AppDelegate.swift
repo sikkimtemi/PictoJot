@@ -73,15 +73,17 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         immediateCaptureItem = NSMenuItem(
             title: "十字スナップショット",
             action: #selector(startImmediateCapture),
-            keyEquivalent: ""
+            keyEquivalent: "5"
         )
+        immediateCaptureItem.keyEquivalentModifierMask = [.command, .shift]
         immediateCaptureItem.target = self
 
         timerCaptureItem = NSMenuItem(
             title: "タイマー十字スナップショット",
             action: #selector(startTimerCapture),
-            keyEquivalent: ""
+            keyEquivalent: "6"
         )
+        timerCaptureItem.keyEquivalentModifierMask = [.command, .shift]
         timerCaptureItem.target = self
 
         let showItem = NSMenuItem(
